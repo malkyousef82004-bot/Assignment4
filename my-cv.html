@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <!-- TODO 1: أضف عنوان الصفحة والترميز -->
+    <meta charset="UTF-8">
+    <title>ملك يوسف - سيرة ذاتية</title>
+  <style>
+    /* TODO 1: تنسيق الصفحة والخط (خلفية داكنة، لون نص فاتح، ونوع الخط Inter) */
+    body {
+        font-family: 'Inter', sans-serif;
+        background-color: #121212;
+        color: #e0e0e0;
+        line-height: 1.6;
+        margin: 0;
+        padding: 20px;
+    }
+
+    /* TODO 6: ظل الحاوية لتبدو كبطاقة عائمة */
+    .cv-container {
+        max-width: 800px;
+        margin: auto;
+        background-color: #1e1e1e;
+        padding: 30px;
+        border-radius: 12px;
+        box-shadow: 0 5px 30px rgba(0, 0, 0, 0.3);
+    }
+
+    /* TODO 2: رأس بخلفية متدرجة (Gradient) ونص في المنتصف */
+    .cv-header {
+        background: linear-gradient(135deg, #1a1a2e, #16213e);
+        text-align: center;
+        padding: 40px;
+        border-radius: 10px;
+    }
+
+    /* TODO 7: صورة دائرية مع إطار أخضر وظل بحجم 150px */
+    .cv-header img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        border: 3px solid #4caf50;
+        box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+        object-fit: cover;
+    }
+
+    /* TODO 3: المهارات على شكل وسوم ملوّنة بحواف دائرية */
+    .cv-skills {
+        list-style: none;
+        padding: 0;
+    }
+    
+    .cv-skills li {
+        display: inline-block;
+        background: #2d2d2d;
+        margin: 5px;
+        padding: 5px 15px;
+        border-radius: 20px;
+        color: #4caf50;
+    }
+
+    /* TODO 4: جدول منسق (حدود، خلفية العناوين، ألوان متناوبة للصفوف) */
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 20px;
+    }
+
+    th, td {
+        border: 1px solid #444;
+        padding: 12px;
+        text-align: right;
+    }
+
+    thead {
+        background-color: #4caf50;
+        color: #fff;
+    }
+
+    tbody tr:nth-child(even) {
+        background-color: #2a2a2a;
+    }
+
+    /* TODO 5: تنسيق الروابط (لون أخضر، بدون خط، وتأثير hover) */
+    a {
+        color: #4caf50;
+        text-decoration: none;
+        transition: 0.3s;
+    }
+
+    a:hover {
+        color: #81c784;
+        text-decoration: underline;
+    }
+  </style>
+  
+  
+</head>
+<body>
+
+    <!-- (HEADER) قسم الترويسة -->
+    <!-- TODO 2: أضف اسمك كعنوان رئيسي، مسماك الوظيفي، ونبذة قصيرة -->
+    <h1>ملك يوسف</h1>
+    <h2>طالبة نظم معلومات إدارية</h2>
+    <p>أنا طالبة أدرس نظم معلومات إدارية في جامعة الأقصى، شغوفة بتطوير وتصميم المواقع الإلكترونية والتقنيات الحديثة.</p>
+    
+    <hr>
+
+    <!-- (PHOTO) قسم الصورة -->
+    <!-- TODO 3: أضف صورتك الشخصية باستخدام الوسم figure و img و figcaption -->
+    <figure>
+        <img src="https://via.placeholder.com/200x200" alt="صورة الشخصية لملك يوسف" width="200">
+        <figcaption>صورة شخصية</figcaption>
+    </figure>
+
+    <hr>
+
+    <!-- (SKILLS) قسم المهارات -->
+    <!-- TODO 4: أضف عنوان "المهارات" وقائمة غير مرتبة فيها 5 مهارات على الأقل -->
+    <h2>المهارات</h2>
+    <ul>
+        <li>HTML & CSS</li>
+        <li>JavaScript</li>
+        <li>C# Programming</li>
+        <li>UI/UX Design (Figma)</li>
+        <li>Computer Networks (Cisco Packet Tracer)</li>
+    </ul>
+
+    <hr>
+
+    <!-- (EDUCATION) قسم التعليم -->
+    <!-- TODO 5: أضف عنوان "التعليم" وجدول يحتوي على السنة، الجامعة، الدرجة العلمية -->
+    <h2>التعليم</h2>
+    <table border="1">
+        <thead>
+            <tr>
+                <th>السنة</th>
+                <th>الجامعة</th>
+                <th>الدرجة العلمية</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>2022-2026</td>
+                <td>جامعة الأقصى</td>
+                <td>بكالوريوس في نظم معلومات إدارية</td>
+            </tr>
+            <tr>
+                <td>2021 - 2022</td>
+                <td>المدرسة الثانوية</td>
+                <td>الثانوية العامة (التوجيهي)</td>
+            </tr>
+        </tbody>
+    </table>
+
+    <hr>
+
+    <!-- (EXPERIENCE) قسم الخبرات -->
+    <!-- TODO 6: أضف قائمة مرتبة بخبراتك من الأحدث للأقدم (المسمى الوظيفي - الشركة - السنة) -->
+    <h2>الخبرات</h2>
+    <ol>
+        <li>مصمم واجهات مستخدم وتجربة استخدام (UI/UX Designer) - مشاريع تدريبية (2025 - 2026)</li>
+        <li>متدرب أمن شبكات وإعداد البنى التحتية - مشاريع أكاديمية (2024 - 2025)</li>
+        <li>مطور واجهات أمامية مبتدئ (Front-End Developer) (أعمال طلابية)</li>
+    </ol>
+
+    <hr>
+
+    <!-- (CONTACT) قسم التواصل -->
+    <!-- TODO 7: أضف روابط البريد، الهاتف، ولينكد إن، وقيت هب يفتح بتبويب جديد -->
+    <h2>التواصل</h2>
+    <ul>
+        <li><a href="mailto:malak.yousef@email.com">راسلني عبر البريد الإلكتروني</a></li>
+        <li><a href="tel:+970590000000">اتصل بي هاتفياً</a></li>
+        <li><a href="https://github.com/yourusername" target="_blank">حسابي على GitHub</a></li>
+        <li><a href="https://linkedin.com/in/yourusername" target="_blank">حسابي على LinkedIn</a></li>
+    </ul>
+
+</body>
+</html>
